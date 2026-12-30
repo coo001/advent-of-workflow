@@ -1,0 +1,12 @@
+version: 1
+common:
+  appLogDestination: file
+  daprdLogDestination: file
+apps:
+  - appID: station
+    appDirPath: .
+    env:
+      APP_ID: station
+      PYTHONDONTWRITEBYTECODE: '1'
+      # ENABLE_V2: '1'   # leave unset for the v1 phase, set to '1' when restarting the worker for v2
+    command: [python3, worker.py]
