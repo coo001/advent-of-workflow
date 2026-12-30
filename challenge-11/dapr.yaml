@@ -1,0 +1,17 @@
+version: 1
+common:
+  appLogDestination: file
+  daprdLogDestination: file
+apps:
+  - appID: station
+    appDirPath: .
+    env:
+      APP_ID: station
+      PYTHONDONTWRITEBYTECODE: '1'
+    command: [python3, worker.py]
+  - appID: southern-workshop
+    appDirPath: .
+    env:
+      APP_ID: southern-workshop
+      PYTHONDONTWRITEBYTECODE: '1'
+    command: [python3, worker.py]

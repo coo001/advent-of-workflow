@@ -1,0 +1,9 @@
+{
+  "shipmentId": "SH-21",
+  "toys": [
+    "TRAIN",
+    "DOLL",
+    "KITE"
+  ],
+  "colour": "red"
+}
