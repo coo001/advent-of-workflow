@@ -5,7 +5,7 @@ import os
 from dapr.clients import DaprClient
 import dapr.ext.workflow as wf
 
-RETRY = wf.RetryPolicy(first_retry_interval=timedelta(seconds=1), max_number_of_attempts=3, backoff_coefficient=2)
+RETRY = wf.RetryPolicy(first_retry_interval=timedelta(seconds=1), max_number_of_attempts=3, backoff_coefficient=2, max_retry_interval=timedelta(seconds=5))
 WEIGHTS = dict(TRAIN=1200, DOLL=450, KITE=300, ROBOT=2100, DRUM=950, BLOCKS=600, PUZZLE=350, YOYO=80)
 CATALOGUE = [('bicycle','BIK'),('chemistry set','CHM'),('kite','KIT'),('puppy','PUP')]
 
